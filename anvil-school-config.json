@@ -1,0 +1,1154 @@
+{
+  "institution": {
+    "id": "ANVIL-001",
+    "name": "ANVIL International School",
+    "shortName": "ANVIL",
+    "tagline": "Shaping Minds. Building Futures.",
+    "institutionType": "Private Co-Educational School",
+    "educationBoard": "CBSE",
+    "curriculum": "CBSE",
+    "educationSystem": "K-12",
+    "mediumOfInstruction": "English",
+    "schoolType": "Day and Residential School",
+    "gender": "Co-Education",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "city": "Pollachi",
+    "academicYear": "2027-2028",
+    "timezone": "Asia/Kolkata",
+    "currency": "INR",
+    "currencySymbol": "₹",
+    "status": "ACTIVE",
+    "environment": "DEMO",
+    "schoolTypeStatus": "PROPOSED_FOR_APPROVAL"
+  },
+  "branding": {
+    "logo": {
+      "primary": "/assets/branding/anvil-logo-primary.png",
+      "dark": "/assets/branding/anvil-logo-dark.png",
+      "burgundy": "/assets/branding/anvil-logo-burgundy.png",
+      "monochrome": "/assets/branding/anvil-logo-monochrome.png",
+      "icon": "/assets/branding/anvil-icon.png",
+      "favicon": "/favicon.ico",
+      "assetStatus": "PLACEHOLDER_PATHS_REPLACE_WITH_FINAL_EXPORTED_ASSETS"
+    },
+    "colors": {
+      "primary": "#142747",
+      "primaryDark": "#0B1930",
+      "primaryLight": "#E9EDF3",
+      "secondary": "#FFFFFF",
+      "accent": "#8B3A45",
+      "accentLight": "#F5EDEF",
+      "background": "#F9F5EF",
+      "surface": "#FFFFFF",
+      "textPrimary": "#142747",
+      "textSecondary": "#64748B",
+      "border": "#E2E8F0",
+      "moduleAccents": {
+        "dashboard": "#142747",
+        "students": "#3975C6",
+        "academics": "#6257C8",
+        "admissions": "#159A91",
+        "attendance": "#27966A",
+        "examinations": "#8061B9",
+        "fees": "#A98255",
+        "hostel": "#8B3A45",
+        "transport": "#2997B8",
+        "library": "#7955A5",
+        "staff": "#64748B",
+        "communication": "#3975C6",
+        "aiIntelligence": "#5146A5",
+        "settings": "#64748B"
+      },
+      "status": {
+        "success": "#16A36A",
+        "warning": "#E5A323",
+        "error": "#DC4545",
+        "info": "#3478D4",
+        "pending": "#E58A32",
+        "disabled": "#94A3B8"
+      }
+    },
+    "typography": {
+      "fontFamily": "Inter",
+      "headingFont": "Inter",
+      "bodyFont": "Inter",
+      "weights": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700
+      }
+    },
+    "designStyle": [
+      "Premium",
+      "Modern",
+      "Institutional",
+      "Minimal",
+      "Professional"
+    ],
+    "brandDirection": "Premium Institutional",
+    "logoUsage": {
+      "primaryLogo": "Navy crest and wordmark with burgundy details on white or ivory background",
+      "darkLogo": "White wordmark and crest with burgundy details on deep navy background",
+      "burgundyLogo": "White crest and wordmark on burgundy background; limited use for special applications",
+      "monochromeLogo": "Single-color navy version for print and constrained reproduction",
+      "icon": "Simplified crest suitable for favicon and compact application surfaces",
+      "rules": [
+        "Do not add gradients, neon colors, glow effects, or technology-inspired visual motifs.",
+        "Do not recolor the logo with module accent colors.",
+        "Use the official logo asset without stretching, skewing, or changing its proportions.",
+        "Use sufficient clear space around the crest and wordmark.",
+        "Use the dark logo only on sufficiently dark backgrounds."
+      ]
+    },
+    "applicationThemes": {
+      "website": {
+        "header": {
+          "background": "#FFFFFF",
+          "text": "#142747",
+          "accent": "#8B3A45"
+        },
+        "hero": {
+          "background": "#142747",
+          "text": "#FFFFFF",
+          "accent": "#8B3A45"
+        },
+        "content": {
+          "background": "#F9F5EF",
+          "surface": "#FFFFFF",
+          "text": "#142747"
+        },
+        "admissions": {
+          "background": "#142747",
+          "text": "#FFFFFF",
+          "button": "#8B3A45"
+        },
+        "footer": {
+          "background": "#0B1930",
+          "text": "#FFFFFF",
+          "accent": "#8B3A45"
+        }
+      },
+      "erp": {
+        "sidebar": "#142747",
+        "sidebarText": "#FFFFFF",
+        "sidebarActive": "#8B3A45",
+        "topbar": "#FFFFFF",
+        "pageBackground": "#F9F5EF",
+        "card": "#FFFFFF",
+        "primaryButton": "#142747",
+        "secondaryButton": "#FFFFFF",
+        "accentButton": "#8B3A45",
+        "tableHeader": "#F1F4F8",
+        "text": "#142747",
+        "mutedText": "#64748B",
+        "border": "#E2E8F0"
+      },
+      "dark": {
+        "pageBackground": "#0B1930",
+        "surface": "#142747",
+        "text": "#FFFFFF",
+        "mutedText": "#CBD5E1",
+        "border": "#334155",
+        "accent": "#B96A75"
+      }
+    }
+  },
+  "contact": {
+    "address": {
+      "line1": "12/3, Periyar Street",
+      "line2": "Subbegoundenpudur",
+      "city": "Pollachi",
+      "district": "Coimbatore",
+      "state": "Tamil Nadu",
+      "postalCode": "642002",
+      "country": "India",
+      "formatted": "12/3, Periyar Street, Subbegoundenpudur, Pollachi, Tamil Nadu - 642002, India"
+    },
+    "phone": {
+      "office": "04259-000101",
+      "principal": "04259-000102",
+      "accounts": "04259-000103",
+      "admissions": "04259-000104",
+      "hostel": "04259-000105",
+      "vicePrincipal": "04259-000106",
+      "primaryDepartment": "04259-000107",
+      "correspondent": "50000 00001",
+      "secretary": "50000 00002",
+      "tollFree": "1800-000-0000"
+    },
+    "email": {
+      "general": "info@anvil.com",
+      "correspondent": "correspondent@anvil.com",
+      "principal": "principal@anvil.com",
+      "vicePrincipal": "viceprincipal@anvil.com",
+      "secretary": "secretary@anvil.com",
+      "admissions": "admissions@anvil.com",
+      "accounts": "accounts@anvil.com",
+      "administration": "admin@anvil.com",
+      "examinations": "examinations@anvil.com",
+      "humanResources": "hr@anvil.com",
+      "transport": "transport@anvil.com",
+      "support": "support@anvil.com"
+    },
+    "website": null
+  },
+  "leadership": [
+    {
+      "designation": "Correspondent",
+      "name": "Thiru. R. Muthusamy",
+      "qualification": "B.Com., MBA",
+      "phone": "50000 00001",
+      "email": "correspondent@anvil.com"
+    },
+    {
+      "designation": "Principal",
+      "name": "Dr. S. Kalaivani",
+      "qualification": "M.Sc., M.Ed., Ph.D.",
+      "phone": "04259-000102",
+      "email": "principal@anvil.com"
+    },
+    {
+      "designation": "Vice Principal",
+      "name": "Tmt. K. Meenakshi",
+      "qualification": "M.A., B.Ed.",
+      "phone": "04259-000106",
+      "email": "viceprincipal@anvil.com"
+    },
+    {
+      "designation": "Secretary",
+      "name": "Thiru. M. Senthil Kumar",
+      "qualification": "B.E.",
+      "phone": "50000 00002",
+      "email": "secretary@anvil.com"
+    },
+    {
+      "designation": "Headmistress - Primary",
+      "name": "Tmt. P. Revathi",
+      "qualification": "M.A., M.Ed.",
+      "phone": "04259-000107",
+      "email": "primary@anvil.com"
+    }
+  ],
+  "institutionalIdentity": {
+    "vision": "To become a leading educational institution that empowers students with knowledge, creativity, confidence and character, preparing them to become responsible global citizens and future leaders.",
+    "mission": [
+      "Deliver high-quality education through innovative teaching methodologies.",
+      "Develop critical thinking, creativity and problem-solving abilities.",
+      "Encourage ethical values, discipline and social responsibility.",
+      "Promote academic excellence alongside sports, arts and cultural activities.",
+      "Integrate technology into everyday learning.",
+      "Build confidence, leadership and communication skills.",
+      "Encourage lifelong learning and continuous personal development."
+    ],
+    "coreValues": [
+      {
+        "name": "Excellence",
+        "description": "Striving for the highest standards."
+      },
+      {
+        "name": "Integrity",
+        "description": "Practising honesty and responsibility."
+      },
+      {
+        "name": "Innovation",
+        "description": "Encouraging new ideas and creative thinking."
+      },
+      {
+        "name": "Respect",
+        "description": "Valuing every individual."
+      },
+      {
+        "name": "Discipline",
+        "description": "Developing responsibility and self-management."
+      },
+      {
+        "name": "Empathy",
+        "description": "Understanding and supporting others."
+      },
+      {
+        "name": "Collaboration",
+        "description": "Learning and growing together."
+      }
+    ]
+  },
+  "admissions": {
+    "academicYear": "2027-2028",
+    "status": "CLOSED",
+    "applicationsEnabled": false,
+    "applicationMode": [
+      "ONLINE",
+      "OFFLINE"
+    ],
+    "applicationCommencement": {
+      "month": "May",
+      "year": 2027,
+      "date": null,
+      "status": "PROPOSED"
+    },
+    "expectedSchoolReopening": {
+      "month": "June",
+      "year": 2027,
+      "status": "PROPOSED"
+    },
+    "eligibleClasses": [
+      "Pre-KG",
+      "LKG",
+      "UKG",
+      "Grade 1",
+      "Grade 2",
+      "Grade 3",
+      "Grade 4",
+      "Grade 5",
+      "Grade 6",
+      "Grade 7",
+      "Grade 8",
+      "Grade 9",
+      "Grade 10",
+      "Grade 11",
+      "Grade 12"
+    ],
+    "announcement": {
+      "title": "Admissions Currently Closed",
+      "message": "Thank you for your interest and continued trust in ANVIL International School. Admissions for the academic year 2027-2028 are currently closed. New admission applications are expected to commence in May 2027.",
+      "reopeningMessage": "Stay connected with ANVIL International School for upcoming admission announcements.",
+      "banner": "/assets/banners/admissions-closed-2027-2028.png"
+    },
+    "applicationFee": 500,
+    "admissionFee": 5000,
+    "registrationFee": 1000,
+    "requiredDocuments": [
+      "Birth Certificate",
+      "Previous School Transfer Certificate",
+      "Previous Academic Records",
+      "Passport-size Photographs",
+      "Parent or Guardian Details",
+      "Address Proof"
+    ]
+  },
+  "academics": {
+    "academicYear": "2027-2028",
+    "board": "CBSE",
+    "medium": "English",
+    "levels": [
+      {
+        "name": "Pre-Primary",
+        "classes": [
+          "Pre-KG"
+        ],
+        "ageGroup": "3-4 Years"
+      },
+      {
+        "name": "Kindergarten",
+        "classes": [
+          "LKG",
+          "UKG"
+        ],
+        "ageGroup": "4-6 Years"
+      },
+      {
+        "name": "Primary School",
+        "classes": [
+          "Grade 1",
+          "Grade 2",
+          "Grade 3",
+          "Grade 4",
+          "Grade 5"
+        ],
+        "ageGroup": "6-11 Years"
+      },
+      {
+        "name": "Middle School",
+        "classes": [
+          "Grade 6",
+          "Grade 7",
+          "Grade 8"
+        ],
+        "ageGroup": "11-14 Years"
+      },
+      {
+        "name": "Secondary School",
+        "classes": [
+          "Grade 9",
+          "Grade 10"
+        ],
+        "ageGroup": "14-16 Years"
+      },
+      {
+        "name": "Higher Secondary",
+        "classes": [
+          "Grade 11",
+          "Grade 12"
+        ],
+        "ageGroup": "16-18 Years"
+      }
+    ],
+    "streams": [
+      {
+        "name": "Science - Mathematics",
+        "classes": [
+          "Grade 11",
+          "Grade 12"
+        ],
+        "subjects": [
+          "English",
+          "Physics",
+          "Chemistry",
+          "Mathematics",
+          "Computer Science"
+        ]
+      },
+      {
+        "name": "Science - Biology",
+        "classes": [
+          "Grade 11",
+          "Grade 12"
+        ],
+        "subjects": [
+          "English",
+          "Physics",
+          "Chemistry",
+          "Biology",
+          "Mathematics"
+        ]
+      },
+      {
+        "name": "Commerce",
+        "classes": [
+          "Grade 11",
+          "Grade 12"
+        ],
+        "subjects": [
+          "English",
+          "Accountancy",
+          "Business Studies",
+          "Economics",
+          "Applied Mathematics / Informatics Practices"
+        ]
+      }
+    ],
+    "curriculumSubjects": {
+      "prePrimary": [
+        "Early Language Development",
+        "Basic Numeracy",
+        "Environmental Awareness",
+        "Creative Activities",
+        "Music and Movement",
+        "Social Interaction",
+        "Motor Skills Development"
+      ],
+      "kindergarten": [
+        "English",
+        "Mathematics",
+        "Environmental Awareness",
+        "Tamil",
+        "Hindi",
+        "Art and Craft",
+        "Rhymes and Phonics",
+        "Physical Activities"
+      ],
+      "primary": [
+        "English",
+        "Mathematics",
+        "Environmental Studies",
+        "Tamil",
+        "Hindi",
+        "Computer Science",
+        "General Knowledge",
+        "Art and Craft",
+        "Physical Education"
+      ],
+      "middle": [
+        "English",
+        "Mathematics",
+        "Science",
+        "Social Science",
+        "Tamil",
+        "Hindi",
+        "Computer Applications",
+        "Artificial Intelligence",
+        "Physical Education"
+      ],
+      "secondary": [
+        "English Language and Literature",
+        "Mathematics",
+        "Science",
+        "Social Science",
+        "Tamil / Hindi",
+        "Information Technology",
+        "Artificial Intelligence"
+      ]
+    }
+  },
+  "facilities": [
+    "Smart Classrooms",
+    "Science Laboratory",
+    "Computer Laboratory",
+    "Library",
+    "Auditorium",
+    "Sports Ground",
+    "Indoor Sports Facilities",
+    "Cafeteria",
+    "School Transportation",
+    "Medical Room",
+    "Reception",
+    "Administrative Office",
+    "Staff Room"
+  ],
+  "clubs": [
+    "Robotics Club",
+    "Coding Club",
+    "Artificial Intelligence Club",
+    "Science Club",
+    "Mathematics Club",
+    "Literary Club",
+    "Eco Club",
+    "Innovation Club",
+    "Sports Academy",
+    "Arts and Culture Club"
+  ],
+  "feeStructure": {
+    "academicYear": "2027-2028",
+    "currency": "INR",
+    "paymentFrequency": "TERM_WISE",
+    "tuitionPaymentTerms": 4,
+    "annualTuitionFees": {
+      "Pre-KG": 24000,
+      "LKG": 26000,
+      "UKG": 28000,
+      "Grade 1": 32000,
+      "Grade 2": 33000,
+      "Grade 3": 34000,
+      "Grade 4": 35000,
+      "Grade 5": 36000,
+      "Grade 6": 38000,
+      "Grade 7": 39000,
+      "Grade 8": 40000,
+      "Grade 9": 44000,
+      "Grade 10": 46000,
+      "Grade 11": 52000,
+      "Grade 12": 55000
+    },
+    "additionalFees": [
+      {
+        "name": "Application Fee",
+        "amount": 500,
+        "frequency": "ONE_TIME"
+      },
+      {
+        "name": "Admission Fee",
+        "amount": 5000,
+        "frequency": "ONE_TIME"
+      },
+      {
+        "name": "Registration Fee",
+        "amount": 1000,
+        "frequency": "ONE_TIME"
+      },
+      {
+        "name": "Caution Deposit",
+        "amount": 3000,
+        "frequency": "ONE_TIME",
+        "refundable": true
+      },
+      {
+        "name": "Smart Classroom Fee",
+        "amount": 2000,
+        "frequency": "ANNUAL"
+      },
+      {
+        "name": "Library Fee",
+        "amount": 1000,
+        "frequency": "ANNUAL"
+      },
+      {
+        "name": "Laboratory Fee",
+        "amount": 2500,
+        "frequency": "ANNUAL",
+        "applicableFrom": "Grade 6"
+      },
+      {
+        "name": "Examination Fee",
+        "amount": 1500,
+        "frequency": "ANNUAL"
+      },
+      {
+        "name": "Activity Fee",
+        "amount": 1500,
+        "frequency": "ANNUAL"
+      }
+    ],
+    "transportFees": [
+      {
+        "distance": "Within 5 KM",
+        "monthlyFee": 1200
+      },
+      {
+        "distance": "5-10 KM",
+        "monthlyFee": 1600
+      },
+      {
+        "distance": "10-15 KM",
+        "monthlyFee": 2000
+      },
+      {
+        "distance": "Above 15 KM",
+        "monthlyFee": 2500
+      }
+    ],
+    "paymentSchedule": [
+      {
+        "term": "Term 1",
+        "month": "June",
+        "percentage": 25
+      },
+      {
+        "term": "Term 2",
+        "month": "September",
+        "percentage": 25
+      },
+      {
+        "term": "Term 3",
+        "month": "December",
+        "percentage": 25
+      },
+      {
+        "term": "Term 4",
+        "month": "March",
+        "percentage": 25
+      }
+    ],
+    "hostelAvailable": true,
+    "hostelFees": {
+      "status": "PROPOSED_DEMO_PRICING_NOT_APPROVED",
+      "academicYear": "2027-2028",
+      "currency": "INR",
+      "hostelAdmissionFee": {
+        "amount": 3000,
+        "frequency": "ONE_TIME"
+      },
+      "refundableCautionDeposit": {
+        "amount": 5000,
+        "frequency": "ONE_TIME",
+        "refundable": true
+      },
+      "accommodation": [
+        {
+          "category": "Shared Dormitory",
+          "annualFee": 48000
+        },
+        {
+          "category": "Standard Shared Room",
+          "annualFee": 60000
+        },
+        {
+          "category": "Premium Shared Room",
+          "annualFee": 72000
+        }
+      ],
+      "foodMess": {
+        "billingFrequency": "MONTHLY",
+        "components": [
+          {
+            "name": "Breakfast",
+            "monthlyAmount": 800
+          },
+          {
+            "name": "Lunch",
+            "monthlyAmount": 1000
+          },
+          {
+            "name": "Evening Snacks",
+            "monthlyAmount": 500
+          },
+          {
+            "name": "Dinner",
+            "monthlyAmount": 1200
+          }
+        ],
+        "monthlyTotal": 3500
+      },
+      "maintenance": {
+        "amount": 6000,
+        "frequency": "ANNUAL"
+      },
+      "laundry": {
+        "amount": 500,
+        "frequency": "MONTHLY"
+      },
+      "billingAssumptions": {
+        "hostelBillingMonthsUsedForExample": 10,
+        "accommodationBilling": "ANNUAL_OR_CONFIGURABLE_INSTALLMENTS",
+        "foodAndLaundryBilling": "MONTHLY",
+        "maintenanceBilling": "ANNUAL",
+        "depositTreatment": "LIABILITY_NOT_REVENUE"
+      },
+      "exampleFirstYearCalculation": {
+        "accommodation": 48000,
+        "foodMess": 35000,
+        "maintenance": 6000,
+        "laundry": 5000,
+        "recurringTotal": 94000,
+        "admissionFee": 3000,
+        "refundableCautionDeposit": 5000,
+        "firstYearCashCollection": 102000,
+        "assumptions": "Shared dormitory; 10 billing months for food and laundry; excludes tuition and transport."
+      },
+      "paymentSchedule": [
+        {
+          "term": "Term 1",
+          "month": "June",
+          "percentage": 25
+        },
+        {
+          "term": "Term 2",
+          "month": "September",
+          "percentage": 25
+        },
+        {
+          "term": "Term 3",
+          "month": "December",
+          "percentage": 25
+        },
+        {
+          "term": "Term 4",
+          "month": "March",
+          "percentage": 25
+        }
+      ],
+      "notes": [
+        "All hostel fee amounts are proposed demo values and require school approval.",
+        "Boys and girls hostel base rates are currently configured equally.",
+        "Monthly mess and laundry charges must support monthly invoices even when accommodation is billed term-wise.",
+        "Actual billing months, concessions, refunds, late fees and tax treatment must be configurable."
+      ]
+    }
+  },
+  "schoolSchedule": {
+    "academicSession": {
+      "startMonth": "June",
+      "endMonth": "April"
+    },
+    "workingDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "holidays": [
+      "Sunday"
+    ],
+    "schoolOpeningTime": "08:30",
+    "schoolClosingTime": "15:30",
+    "morningAssembly": {
+      "start": "08:30",
+      "end": "08:45"
+    },
+    "lunchBreak": {
+      "start": "12:30",
+      "end": "13:15"
+    }
+  },
+  "departments": [
+    "Management",
+    "Principal Office",
+    "Administration",
+    "Accounts",
+    "Admissions",
+    "Academic Department",
+    "Examination Department",
+    "Human Resources",
+    "IT Department",
+    "Transport Department",
+    "Library Department",
+    "Student Affairs",
+    "Hostel Administration",
+    "Boys Hostel Department",
+    "Girls Hostel Department"
+  ],
+  "userRoles": [
+    "SUPER_ADMIN",
+    "SCHOOL_ADMIN",
+    "CORRESPONDENT",
+    "PRINCIPAL",
+    "VICE_PRINCIPAL",
+    "HEAD_OF_DEPARTMENT",
+    "ACCOUNTANT",
+    "ADMISSION_OFFICER",
+    "TEACHER",
+    "CLASS_TEACHER",
+    "LIBRARIAN",
+    "TRANSPORT_MANAGER",
+    "PARENT",
+    "STUDENT",
+    "HOSTEL_ADMIN",
+    "BOYS_HOSTEL_WARDEN",
+    "GIRLS_HOSTEL_WARDEN",
+    "HOSTEL_STAFF",
+    "HR_MANAGER",
+    "EXAMINATION_CONTROLLER",
+    "TRANSPORT_STAFF",
+    "RECEPTIONIST"
+  ],
+  "systemSettings": {
+    "timezone": "Asia/Kolkata",
+    "dateFormat": "DD-MM-YYYY",
+    "timeFormat": "12-hour",
+    "currency": "INR",
+    "language": "en-IN",
+    "defaultTheme": "light",
+    "supportedThemes": [
+      "light",
+      "dark"
+    ],
+    "notifications": {
+      "email": true,
+      "sms": true,
+      "inApp": true
+    }
+  },
+  "compliance": {
+    "cbseAffiliationNumber": null,
+    "schoolRecognitionNumber": null,
+    "affiliationStatus": "NOT_ASSIGNED",
+    "recognitionStatus": "NOT_ASSIGNED",
+    "note": "Demo institution. Official affiliation and recognition details must be verified before publication."
+  },
+  "metadata": {
+    "configurationVersion": "2.0.0",
+    "lastUpdated": "2026-12-05",
+    "createdFor": "ANVIL International School ERP",
+    "dataClassification": "DEMO",
+    "editable": true,
+    "configurationStatus": "BASELINE_FOR_REVIEW",
+    "sourceNote": "Original institution data retained from supplied JSON. Hostel pricing, expanded ERP modules, AI capabilities, technical baseline and revised branding are proposed additions requiring approval."
+  },
+  "hostelManagement": {
+    "available": true,
+    "status": "PROPOSED_FOR_APPROVAL",
+    "hostels": [
+      {
+        "id": "BOYS_HOSTEL",
+        "name": "ANVIL Boys Hostel",
+        "residentCategory": "MALE",
+        "wardenRole": "BOYS_HOSTEL_WARDEN",
+        "status": "ACTIVE"
+      },
+      {
+        "id": "GIRLS_HOSTEL",
+        "name": "ANVIL Girls Hostel",
+        "residentCategory": "FEMALE",
+        "wardenRole": "GIRLS_HOSTEL_WARDEN",
+        "status": "ACTIVE"
+      }
+    ],
+    "facilities": [
+      "Dormitory Rooms",
+      "Individual Beds",
+      "Warden Office",
+      "Common Room",
+      "Study Room",
+      "Dining Hall",
+      "Kitchen",
+      "Separate Boys Washroom",
+      "Separate Girls Washroom",
+      "Drinking Water",
+      "Laundry Area",
+      "CCTV Security",
+      "Visitor Area",
+      "Medical Assistance",
+      "Emergency Exit"
+    ],
+    "modules": [
+      "Hostel Dashboard",
+      "Building Management",
+      "Room Management",
+      "Bed Management",
+      "Student Allocation",
+      "Warden Management",
+      "Daily Attendance",
+      "Leave Management",
+      "Visitor Management",
+      "Food and Mess Management",
+      "Complaint Management",
+      "Medical Assistance Records",
+      "Hostel Fee Management",
+      "Parent Communication"
+    ],
+    "operationalRules": [
+      "Boys and girls hostel records must be access-controlled and segregated.",
+      "A boys hostel warden must not automatically receive access to girls hostel records, and vice versa.",
+      "Room and bed allocation must prevent double allocation.",
+      "Student leave and visitor entry must be recorded with authorized approval.",
+      "Hostel attendance and emergency contact information must be available to authorized staff."
+    ],
+    "dailySchedule": {
+      "status": "TO_BE_CONFIGURED",
+      "items": [
+        "Wake-up",
+        "Morning Preparation",
+        "Breakfast",
+        "School Departure",
+        "Return from School",
+        "Evening Study",
+        "Dinner",
+        "Night Attendance",
+        "Lights-out"
+      ]
+    }
+  },
+  "erpModules": [
+    {
+      "name": "Authentication and Authorization",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Dashboard Management",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Student Management",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Parent Management",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Staff Management",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Admission Management",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Academic Management",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Class and Section Management",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Attendance Management",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Timetable Management",
+      "priority": "HIGH"
+    },
+    {
+      "name": "Examination Management",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Fee and Accounts Management",
+      "priority": "CRITICAL"
+    },
+    {
+      "name": "Hostel Management",
+      "priority": "HIGH"
+    },
+    {
+      "name": "Transport Management",
+      "priority": "HIGH"
+    },
+    {
+      "name": "Library Management",
+      "priority": "MEDIUM"
+    },
+    {
+      "name": "Inventory Management",
+      "priority": "MEDIUM"
+    },
+    {
+      "name": "Payroll Management",
+      "priority": "HIGH"
+    },
+    {
+      "name": "Communication Management",
+      "priority": "HIGH"
+    },
+    {
+      "name": "Reports and Analytics",
+      "priority": "HIGH"
+    },
+    {
+      "name": "AI Intelligence",
+      "priority": "HIGH"
+    },
+    {
+      "name": "School Website Management",
+      "priority": "MEDIUM"
+    },
+    {
+      "name": "Document Management",
+      "priority": "HIGH"
+    },
+    {
+      "name": "Notifications",
+      "priority": "HIGH"
+    },
+    {
+      "name": "Audit Logs and Security",
+      "priority": "CRITICAL"
+    }
+  ],
+  "aiCapabilities": {
+    "status": "PROPOSED",
+    "features": [
+      {
+        "name": "AI School Assistant",
+        "purpose": "Answer authorized school-information queries."
+      },
+      {
+        "name": "AI Academic Assistant",
+        "purpose": "Assist teachers with lesson preparation."
+      },
+      {
+        "name": "AI Student Assistant",
+        "purpose": "Provide supervised academic learning support."
+      },
+      {
+        "name": "AI Attendance Intelligence",
+        "purpose": "Summarize attendance patterns for authorized staff."
+      },
+      {
+        "name": "AI Performance Analytics",
+        "purpose": "Provide insights from academic performance data."
+      },
+      {
+        "name": "AI Fee Intelligence",
+        "purpose": "Summarize fee collection and outstanding balances."
+      },
+      {
+        "name": "AI Admission Assistant",
+        "purpose": "Assist with admission enquiries."
+      },
+      {
+        "name": "AI Report Generator",
+        "purpose": "Draft administrative summaries and reports."
+      },
+      {
+        "name": "AI Hostel Assistant",
+        "purpose": "Answer authorized hostel-related queries."
+      },
+      {
+        "name": "AI Communication Assistant",
+        "purpose": "Draft school notices and parent communications."
+      }
+    ],
+    "guardrails": [
+      "Enforce role-based access to all student, parent, staff and financial information.",
+      "Do not allow AI to independently approve admissions, fees, leave, discipline or student-risk decisions.",
+      "Require human review before sending external communications or changing official records.",
+      "Minimize personal data sent to external AI services and maintain audit logs."
+    ]
+  },
+  "technicalBaseline": {
+    "status": "PROPOSED_NOT_IMPLEMENTED",
+    "frontend": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS v4"
+    ],
+    "backend": [
+      "Node.js",
+      "Express",
+      "TypeScript"
+    ],
+    "database": "PostgreSQL",
+    "databaseHosting": "Neon",
+    "orm": "Drizzle ORM",
+    "authentication": "Role-Based Authentication and Authorization",
+    "fileStorageOptions": [
+      "Cloudinary",
+      "ImageKit"
+    ],
+    "cache": "Redis",
+    "frontendHosting": "Vercel",
+    "backendHosting": "Render",
+    "aiIntegration": "LLM API Integration"
+  },
+  "projectGovernance": {
+    "developmentApproach": "PHASE_BY_PHASE",
+    "approvalRequiredBeforeNextPhase": true,
+    "phases": [
+      {
+        "id": "00",
+        "name": "Project Initialization",
+        "status": "BASELINE_PREPARED"
+      },
+      {
+        "id": "01",
+        "name": "Requirement Analysis and Validation",
+        "status": "BASELINE_PREPARED"
+      },
+      {
+        "id": "02",
+        "name": "Product Requirements Document",
+        "status": "PENDING_APPROVAL"
+      },
+      {
+        "id": "03",
+        "name": "System Architecture",
+        "status": "PENDING"
+      },
+      {
+        "id": "04",
+        "name": "Database Design",
+        "status": "PENDING"
+      },
+      {
+        "id": "05",
+        "name": "UI and UX Design System",
+        "status": "PENDING"
+      },
+      {
+        "id": "06",
+        "name": "Asset Integration",
+        "status": "PENDING"
+      },
+      {
+        "id": "07",
+        "name": "Project Foundation",
+        "status": "PENDING"
+      },
+      {
+        "id": "08",
+        "name": "Core Development",
+        "status": "PENDING"
+      },
+      {
+        "id": "09",
+        "name": "AI Integration",
+        "status": "PENDING"
+      },
+      {
+        "id": "10",
+        "name": "Module Integration",
+        "status": "PENDING"
+      },
+      {
+        "id": "11",
+        "name": "Testing and Security Audit",
+        "status": "PENDING"
+      },
+      {
+        "id": "12",
+        "name": "Deployment",
+        "status": "PENDING"
+      },
+      {
+        "id": "13",
+        "name": "Final Audit",
+        "status": "PENDING"
+      }
+    ]
+  }
+}

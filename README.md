@@ -154,18 +154,24 @@ flowchart TD
 
 ```text
 campusone-intelligent-erp/
-├── public/
-│   └── assets/
-│       └── branding/
-│           └── anvil-school-logo.png   # Demo institution logo (unmodified)
-└── README.md
+├── .gitignore
+├── README.md
+├── anvil-school-config.json
+└── docs/
+    ├── 01_FOUNDATION_AND_PRODUCT/
+    ├── 02_ARCHITECTURE_AND_DESIGN/
+    ├── 03_DATABASE/
+    ├── 04_API/
+    ├── 05_SECURITY_AND_RBAC/
+    ├── 06_WORKFLOWS_AND_BUSINESS_RULES/
+    ├── 07_UI_UX/
+    ├── 08_IMPLEMENTATION_AND_EXECUTION/
+    ├── 09_TESTING_AND_QUALITY/
+    ├── 10_GOVERNANCE_AND_SCHOOL_POLICIES/
+    └── audit/
 ```
 
-Generate the actual tree with:
-
-```bash
-tree -L 3 -I "node_modules|.next|dist|.git"
-```
+> **Note:** `public/assets/branding/anvil-school-logo.png` is referenced in the header above as a placeholder; no image or media assets are currently present in the repository.
 
 ---
 
@@ -182,7 +188,7 @@ tree -L 3 -I "node_modules|.next|dist|.git"
 ### Installation
 
 ```bash
-git clone https://github.com/<owner>/campusone-intelligent-erp.git
+git clone https://github.com/saikriz898/campusone-intelligent-erp.git
 cd campusone-intelligent-erp
 ```
 
@@ -282,14 +288,18 @@ Link each document here once the file exists in the repository.
 
 | Document | Location |
 | --- | --- |
-| Product Requirements Document | _To be added_ |
-| Software Requirements Specification | _To be added_ |
-| Project Baseline | _To be added_ |
-| Architecture Documentation | _To be added_ |
-| Database Documentation | _To be added_ |
-| API Documentation | _To be added_ |
-| Security Documentation | _To be added_ |
-| Implementation Roadmap | _To be added_ |
+| Product Requirements Document | [PRD v1.0](docs/01_FOUNDATION_AND_PRODUCT/ANVIL_INTERNATIONAL_SCHOOL_ERP_PRD_v1.0.md) |
+| Software Requirements Specification | [SRS v1.0](docs/01_FOUNDATION_AND_PRODUCT/ANVIL_INTERNATIONAL_SCHOOL_ERP_SRS_v1.0.md) |
+| Project Baseline | [Project Baseline](docs/01_FOUNDATION_AND_PRODUCT/ANVIL_ERP_PROJECT_BASELINE.md) |
+| Architecture Documentation | [System Architecture v1.0](docs/02_ARCHITECTURE_AND_DESIGN/ANVIL_INTERNATIONAL_SCHOOL_ERP_SYSTEM_ARCHITECTURE_v1.0.md) |
+| AI Architecture Specification | [AI ERP Architecture v1.0](docs/02_ARCHITECTURE_AND_DESIGN/ANVIL_AI_POWERED_ERP_ARCHITECTURE_AND_IMPLEMENTATION_SPEC_v1.0.md) |
+| Database Documentation | [Database Design v1.0](docs/03_DATABASE/ANVIL_INTERNATIONAL_SCHOOL_ERP_DATABASE_DESIGN_DOCUMENT_v1.0.md) |
+| API Documentation | [API Specification v1.0](docs/04_API/ANVIL_INTERNATIONAL_SCHOOL_ERP_API_SPECIFICATION_v1.0.md) |
+| Security & RBAC Documentation | [RBAC Permission Matrix v1.0](docs/05_SECURITY_AND_RBAC/ANVIL_INTERNATIONAL_SCHOOL_ERP_RBAC_PERMISSION_MATRIX_v1.0.md) |
+| UI/UX Page Inventory | [Complete Application Page Inventory v1.0](docs/07_UI_UX/CAMPUSONE_COMPLETE_PAGE_INVENTORY_v1.0.md) |
+| Public Website UI/UX Floorplan | [Public Website UI/UX Floorplan v1.0](docs/07_UI_UX/CAMPUSONE_ANVIL_PUBLIC_WEBSITE_UI_UX_FLOORPLAN_v1.0.md) |
+| Implementation Roadmap | [Master Implementation Plan](docs/08_IMPLEMENTATION_AND_EXECUTION/MASTER_IMPLEMENTATION_PLAN.md) |
+| Repository Audit Report | [Repository Audit Report](docs/audit/REPOSITORY_AUDIT_REPORT.md) |
 
 ---
 
@@ -319,7 +329,7 @@ A license has not yet been specified for this project. Until one is added, all r
 | **Repository** | `campusone-intelligent-erp` |
 | **Category** | AI-Powered EdTech SaaS |
 | **Demo institution** | ANVIL International School |
-| **Owner** | _To be confirmed from the GitHub repository owner_ |
+| **Owner** | `saikriz898` ([GitHub](https://github.com/saikriz898)) |
 
 The ANVIL International School name and logo are used only to demonstrate CampusOne and remain the property of their respective owner.
 
